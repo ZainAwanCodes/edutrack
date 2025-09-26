@@ -1,0 +1,10 @@
+<Classes>
+  <Class>
+    <Id>101</Id>
+    <Name>CS-101</Name>
+    <TeacherId>2</TeacherId>
+    <Students>
+      <StudentId>3</StudentId>
+    </Students>
+  </Class>
+</Classes>

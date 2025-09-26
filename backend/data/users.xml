@@ -1,0 +1,23 @@
+<Users>
+  <User>
+    <Id>1</Id>
+    <Username>admin</Username>
+    <Email>admin@example.com</Email>
+    <Role>ADMIN</Role>
+    <FullName>Admin User</FullName>
+  </User>
+  <User>
+    <Id>2</Id>
+    <Username>teacher1</Username>
+    <Email>teacher1@example.com</Email>
+    <Role>TEACHER</Role>
+    <FullName>Teacher One</FullName>
+  </User>
+  <User>
+    <Id>3</Id>
+    <Username>student1</Username>
+    <Email>student1@example.com</Email>
+    <Role>STUDENT</Role>
+    <FullName>Student One</FullName>
+  </User>
+</Users>

@@ -1,0 +1,10 @@
+<AttendanceRecords>
+  <Record>
+    <Id>1001</Id>
+    <StudentId>3</StudentId>
+    <ClassId>101</ClassId>
+    <Date>2025-09-25</Date>
+    <Status>PRESENT</Status>
+    <RecordedById>2</RecordedById>
+  </Record>
+</AttendanceRecords>
